@@ -4,13 +4,16 @@ Course: CSC101 – Applications of ICT
 1. Cloud Computing
 Cloud computing is the use of services such as online storage, software, and computing power through
  the internet instead of depending only on a personal computer.
+Everyday example: Google Drive lets you save files online and open them from different devices using the internet.
 
 
 2. Computer Network
 A computer network is a group of two or more computers or devices connected so they can communicate
  and share information and resources.
+Everyday example: Devices connected to the same home Wi-Fi network can communicate through the network and share the internet connection.
 
 
 3. Artificial Intelligence (AI)
 Artificial Intelligence (AI) is technology that enables computers or machines to perform tasks
  that usually require human intelligence, such as understanding language, recognizing images, or making predictions.
+Everyday example: A voice assistant can understand a spoken question and provide an answer.
